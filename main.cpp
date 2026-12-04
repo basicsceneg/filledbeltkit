@@ -46,10 +46,26 @@ void power_of_two() {
     (void)is_power;
 }
 
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
 extern "C" int brisk_hollow();
-extern "C" void brisk_prism();
-extern "C" void cedar_beacon();
-extern "C" void amber_willow();
+extern "C" void silver_harbor();
+extern "C" void quiet_prism();
+extern "C" void calm_willow();
 
 int main() {
     sum_squares();
@@ -58,8 +74,10 @@ int main() {
     center_digit();
     greatest_divisor();
     power_of_two();
-    brisk_prism();
-    cedar_beacon();
-    amber_willow();
+    double_value();
+    fibonacci_step();
+    silver_harbor();
+    quiet_prism();
+    calm_willow();
     return brisk_hollow();
 }
