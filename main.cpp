@@ -30,20 +30,36 @@ void center_digit() {
     (void)center;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
 extern "C" int brisk_hollow();
-extern "C" void eager_summit();
-extern "C" void sable_prism();
-extern "C" void quiet_canyon();
-extern "C" void hidden_quartz();
+extern "C" void brisk_prism();
+extern "C" void cedar_beacon();
+extern "C" void amber_willow();
 
 int main() {
     sum_squares();
     leading_zeros();
     mod_cycle();
     center_digit();
-    eager_summit();
-    sable_prism();
-    quiet_canyon();
-    hidden_quartz();
+    greatest_divisor();
+    power_of_two();
+    brisk_prism();
+    cedar_beacon();
+    amber_willow();
     return brisk_hollow();
 }
