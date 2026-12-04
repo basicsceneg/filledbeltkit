@@ -62,10 +62,30 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
 extern "C" int brisk_hollow();
-extern "C" void silver_harbor();
-extern "C" void quiet_prism();
-extern "C" void calm_willow();
+extern "C" void calm_boulder();
+extern "C" void brisk_cove();
+extern "C" void eager_fjord();
 
 int main() {
     sum_squares();
@@ -76,8 +96,10 @@ int main() {
     power_of_two();
     double_value();
     fibonacci_step();
-    silver_harbor();
-    quiet_prism();
-    calm_willow();
+    vector_reverse();
+    digit_product();
+    calm_boulder();
+    brisk_cove();
+    eager_fjord();
     return brisk_hollow();
 }
